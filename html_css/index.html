@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Stopwatch Assignment</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<main class="center">
+<h1 class="title">Stopwatch</h1>
+
+
+<section class="stopwatch-card">
+<div id="display" class="display">00:00:00:000</div>
+
+
+<div class="controls">
+<button id="startBtn" class="btn">Start</button>
+<button id="pauseBtn" class="btn" disabled>Pause</button>
+<button id="resetBtn" class="btn">Reset</button>
+<button id="castBtn" class="btn">Cast</button>
+</div>
+
+
+<div class="casts">
+<h2 class="casts-title">Casts</h2>
+<ul id="castsList" class="casts-list"></ul>
+</div>
+</section>
+
+
+<footer class="notes">
+<p>Format: <strong>HH:MM:SS:MS</strong> — milliseconds are 3 digits.</p>
+</footer>
+</main>
+
+
+<script src="../js/app.js" defer></script>
+</body>
+</html>
